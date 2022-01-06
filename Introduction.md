@@ -20,7 +20,8 @@ A partir de là, Suizen se dit qu'il peux changer les choses. Avec ces pouvoirs,
 Ah, le gameplay! Il fallait préciser :)<br />
 Ce jeu se jouera à deux joueurs en gameplay asymétrique. Un joueur jouera sur mobile, incarnant l'IA de la puce, AIRM (Artificial Intelligence for Rearrangements of Molecules), ou Airmie, comme Suizen aime l'appeller; et l'autre sur PC, justement, incarnant Suizen.<br />
 L’essentiel du jeu réside dans les combats.<br />
-(entre chaque combat, une carte du monde apparait pour que les joueurs décident où ils vont, cf [Liaison inter-combat](https://github.com/DonTomasDeLaVega/CaBaiReTiWiki/wiki/D%C3%A9tails:-Liaisons.))<br />
+(entre chaque combat, une carte du monde apparait pour que les joueurs décident où ils vont, cf [Liaison inter-combat](https://github.com/DonTomasDeLaVega/CaBaiReTiWiki/wiki/D%C3%A9tails:-Liaisons.))
+
 ##Combats:
 ### Partie PC:
 Lors des combats, le joueur PC contrôle un personnage (voir 3C: PC) sur une grille de 6*5 cases. Sur cette grille, des ennemis bougent et attaquent en temps réel.<br />
