@@ -8,5 +8,5 @@
 
 
 # [Détails: Liaisons inter combat](https://github.com/DonTomasDeLaVega/CaBaiReTiWiki/wiki/D%C3%A9tails:-Liaisons-inter-combat.)
-  * [Partie PC](https://github.com/DonTomasDeLaVega/CaBaiReTiWiki/wiki/Introduction#partie-pc)
-  * [Partie Mobile](https://github.com/DonTomasDeLaVega/CaBaiReTiWiki/wiki/Introduction#partie-pc)
+* [Partie PC](https://github.com/DonTomasDeLaVega/CaBaiReTiWiki/wiki/Introduction#partie-pc)
+* [Partie Mobile](https://github.com/DonTomasDeLaVega/CaBaiReTiWiki/wiki/Introduction#partie-pc)
