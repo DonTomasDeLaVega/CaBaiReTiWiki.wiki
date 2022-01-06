@@ -16,4 +16,6 @@ Deux choses définissent un loot:
 > * Petit
 > * Moyen
 > * Grand
-> * Random (entre les trois plus haut)
+> * Random (entre les trois plus haut)<br/>
+
+[Retourner à l'introduction](https://github.com/DonTomasDeLaVega/CaBaiReTiWiki/wiki/Introduction#partie-pc)
