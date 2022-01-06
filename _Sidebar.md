@@ -1,8 +1,8 @@
 # [Home](https://github.com/DonTomasDeLaVega/CaBaiReTiWiki/wiki)
 # [Introduction](https://github.com/DonTomasDeLaVega/CaBaiReTiWiki/wiki/Introduction)
-## [Cabai-quoi ?](https://github.com/DonTomasDeLaVega/CaBaiReTiWiki/wiki/Introduction#cabai-quoi-)
-## [Quel est le pitch du jeu ?](https://github.com/DonTomasDeLaVega/CaBaiReTiWiki/wiki/Introduction#quel-est-le-pitch-du-jeu-)
-## [Bon... Je rectifie. Quel est le pitch du GAMEPLAY du jeu?](https://github.com/DonTomasDeLaVega/CaBaiReTiWiki/wiki/Introduction#bon-je-rectifie-quel-est-le-pitch-du-gameplay-du-jeu)
+[Cabai-quoi ?](https://github.com/DonTomasDeLaVega/CaBaiReTiWiki/wiki/Introduction#cabai-quoi-)
+[Quel est le pitch du jeu ?](https://github.com/DonTomasDeLaVega/CaBaiReTiWiki/wiki/Introduction#quel-est-le-pitch-du-jeu-)
+[Bon... Je rectifie. Quel est le pitch du GAMEPLAY du jeu?](https://github.com/DonTomasDeLaVega/CaBaiReTiWiki/wiki/Introduction#bon-je-rectifie-quel-est-le-pitch-du-gameplay-du-jeu)
 [Partie PC](https://github.com/DonTomasDeLaVega/CaBaiReTiWiki/wiki/Introduction#partie-pc)
 [Partie Mobile](https://github.com/DonTomasDeLaVega/CaBaiReTiWiki/wiki/Introduction#partie-pc)
 
