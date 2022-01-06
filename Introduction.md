@@ -15,7 +15,18 @@ La voix sortait en réalité d'un vieux jukebox à l'allure vieillotte, qui aura
 Par la magie du scénario, Suizen accepta. <br />
 <br />
 Cette puce est en réalité une puce secret défense de l'état, permettant a son hôte d'effectuer des réarrangements moléculaires à volonté.
-A partir de là, Suizen se dit qu'il peux changer les choses. Avec ces pouvoirs, il veux aller à l'épicentre des intelligences artificielles, afin de shutdown toutes les IA.
+A partir de là, Suizen se dit qu'il peux changer les choses. Avec ces pouvoirs, il veux aller à l'épicentre des intelligences artificielles, afin de shutdown toutes les IA.<br />
 # Bon... Je rectifie. Quel est le pitch du **GAMEPLAY** du jeu?
-Ah, le gameplay! Il fallait préciser :)
-Ce jeu se jouera à deux joueurs en gameplay asymétrique. Un joueur jouera sur mobile, incarnant l'IA de la puce, AIRM (Artificial Intelligence for Rearrangements of Molecules), ou Airmie, comme Suizen aime l'appeller; et l'autre sur PC, justement, incarnant Suizen.
+Ah, le gameplay! Il fallait préciser :)<br />
+Ce jeu se jouera à deux joueurs en gameplay asymétrique. Un joueur jouera sur mobile, incarnant l'IA de la puce, AIRM (Artificial Intelligence for Rearrangements of Molecules), ou Airmie, comme Suizen aime l'appeller; et l'autre sur PC, justement, incarnant Suizen.<br />
+L’essentiel du jeu réside dans les combats.<br />
+(entre chaque combat, une carte du monde apparait pour que les joueurs décident où ils vont)<br />
+Lors des combats, le joueur PC contrôle un personnage (voir 3C: PC) sur une grille de 6*5 cases. Sur cette grille, des ennemis bougent et attaquent en temps réel.<br />
+Le joueur ne peux aller que sur les cases bleues ci-dessous. Il doit utiliser ses armes,
+pour la plupart à distance, afin de triompherdes ennemis. Il possède des attaques de bases, et aussi des sorts plus puissants,que le joueur mobile peux lui délivrer.<br />
+## Partie Mobile:
+Le joueur mobile possèdera diverses cartes, des puces, pouvant gérer des modifications corporelles, moléculaires, sur le corps du personnage PC.<br />
+Il pourra, avec certaines contraintes, choisir des puces a envoyer au joueur PC, afin que celui-ci puisse les utiliser quand il le veut en temps réel. <br />
+Ensuite, afin de pouvoir re-effectuer cette action, il devra compléter une série de mini jeux rapides et successifs. Après un certain quota atteins, il peux retransférer des puces au PC. <br />
+Pendant ce temps, le joueur PC doit se défendre avec ce qu’il a! ce qui le poussera à utiliser ses puces avec parcimonie… Ou non!<br />
+
