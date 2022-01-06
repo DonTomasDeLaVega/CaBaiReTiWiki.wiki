@@ -5,7 +5,7 @@ Ref: _Slay The Spire_
 Cette carte sera affichée sur PC. Suizen a la carte, et il peux avoir des détails sur les combats à venir sur les différents prochains combats. La difficulté du combat, essentiellement.
 # Partie Mobile
 Quant à Airmie, elle a des informations quant aux récompenses que donnerais le combat. Dans une certaine mesure:
-![Exemple de Loot](https://cdn.discordapp.com/attachments/918445759605657631/918449223429668904/unknown.png)
+![Exemple de Loot](https://cdn.discordapp.com/attachments/918445759605657631/918449223429668904/unknown.png)<br/>
 Voici un prototype de ce qu'aurait Airmie comme écran au moment où Suizen aurait la carte.
 Deux choses définissent un loot:
 * Un nom commun de l'objet qu'on obtiendra:
