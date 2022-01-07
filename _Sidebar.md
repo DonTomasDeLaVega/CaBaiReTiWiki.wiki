@@ -8,9 +8,9 @@
   * [_Partie Mobile_](https://github.com/DonTomasDeLaVega/CaBaiReTiWiki/wiki/Introduction#partie-pc)
 
 [**Détails: Liaisons inter combat**](https://github.com/DonTomasDeLaVega/CaBaiReTiWiki/wiki/D%C3%A9tails:-Liaisons-inter-combat.)
-* [_Partie PC_](https://github.com/DonTomasDeLaVega/CaBaiReTiWiki/wiki/Introduction#partie-pc)
-* [_Partie Mobile_](https://github.com/DonTomasDeLaVega/CaBaiReTiWiki/wiki/Introduction#partie-pc)
+* [Partie PC](https://github.com/DonTomasDeLaVega/CaBaiReTiWiki/wiki/Introduction#partie-pc)
+* [Partie Mobile](https://github.com/DonTomasDeLaVega/CaBaiReTiWiki/wiki/Introduction#partie-pc)
 
 [**3C**](https://github.com/DonTomasDeLaVega/CaBaiReTiWiki/wiki/3C)
-* [_Partie PC_](https://github.com/DonTomasDeLaVega/CaBaiReTiWiki/wiki/3C#pc)
-* [_Partie Mobile_](https://github.com/DonTomasDeLaVega/CaBaiReTiWiki/wiki/3C#mobile-)
+* [Partie PC](https://github.com/DonTomasDeLaVega/CaBaiReTiWiki/wiki/3C#pc)
+* [Partie Mobile](https://github.com/DonTomasDeLaVega/CaBaiReTiWiki/wiki/3C#mobile-)
