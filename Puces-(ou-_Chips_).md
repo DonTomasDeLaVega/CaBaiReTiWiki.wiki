@@ -90,3 +90,20 @@ Indicateur de dmg: 30<br/>
 Description : plante tes mains dans le sol, et déclenche un tsunami avec le terrain (pas d'eau, mais avec du BETON genre, parce que tu peux rendre le béton liquide, réarrangement moléculaire)<br/>
 Schéma :<br/>
 ![](https://cdn.discordapp.com/attachments/927847696969130004/928932392209645578/unknown.png)
+# Chips: Spécial
+Nom : Shock Fiber
+Indicateur de dmg: 0/aucun<br/>
+Description : ajoute un effet de stun a ta prochaine carte (à chaque fois qu'elle fait des dégats. Si elle fait des dégats plusieurs fois, le stun se cumule)<br/>
+***
+Nom : Shield<br/>
+Indicateur de dmg: 0/aucun<br/>
+Description : crée un bouclier/champ de force/quoi, pour annuler les dégats du prochain coup (et déclenche les frames d'invincibilité après)<br/>
+***
+Nom : Harden<br/>
+Indicateur de dmg: 0/aucun<br/>
+Description : durcis le corps de Suizen. Divise par 2 les dégâts reçus. <br/>
+Type : spécial<br/>
+***
+Nom : Attack++<br/>
+Indicateur de dmg: 20<br/>
+Description : augmente l'indicateur de dégats de la puce précédente choisie de 20<br/>
