@@ -18,14 +18,12 @@ Mais avant, une session de Q&A (c'est plus une légende des schémas, du coup.):
 Nom : Mutation : Sword<br/>
 Indicateur de dmg: 90<br/>
 Description : transforme ton bras en épée, et tape le bloc devant toi.<br/>
-Type : corps à corps<br/>
 Schéma :<br/>
 ![](https://cdn.discordapp.com/attachments/927847696969130004/928932050428387369/unknown.png)<br/>
 ***
 Nom : Mutation : Cleaver<br/>
 Indicateur de dmg: 90<br/>
 Description : transforme ton bras en large épée, et tape les trois blocs devant toi.<br/>
-Type : corps à corps<br/>
 Schéma :<br/>
 ![](https://cdn.discordapp.com/attachments/927847696969130004/928932136126390300/unknown.png)<br/>
 ***
@@ -38,7 +36,57 @@ Schéma :<br/>
 # Chips: Distance
 Nom : Ondulation<br/>
 Indicateur de dmg: 30<br/>
-Description : envoie une onde de choc lente sur les ennemis<br/>
-Type : distance<br/>
+Description : envoie une onde de choc lente sur les ennemis.<br/>
 Schéma:<br/>
 ![](https://cdn.discordapp.com/attachments/927847696969130004/928931749445120020/unknown.png)
+***
+Nom : Brise air<br/>
+Indicateur de dmg: 30<br/>
+Description : frappe l'air avec ta paume tellement vite que l'onde de choc repousse les ennemis.<br/>
+Schéma:<br/>
+![](https://cdn.discordapp.com/attachments/927847696969130004/928931845381423174/unknown.png)
+***
+Nom : Ex-Slash<br/>
+Indicateur de dmg: 30<br/>
+Description :  transforme ton bras en épée, et tranche le sol devant toi, afin d'envoyer un projectile de sol genre (c'est clair?). Puis, si le projectile touche, ça projette l'ennemi en l'air, le rendant vulnérable, et tu lui fonces dessus et l'assaille de 5 coups (invincible pdt que tu le frappes, et t'es en l'air.). (l'attaque fait donc 30 + (30*5 = 150) = 180 dégâts totaux.)
+Attention: les ennemis invincibles aux projectiles sont donc invincibles à cette attaque.
+Inversement, les ennemis invincibles aux CaC seront vulnérables à cette attaque.<br/>
+Schéma: (projectile)<br/>
+![](https://cdn.discordapp.com/attachments/927847696969130004/928931749445120020/unknown.png)
+***
+Nom : Blaster<br/>
+Indicateur de dmg: 40<br/>
+Description : transforme ton bras en canon et tire un projectile de lumière qui fait des dégâts au premier ennemi touché sur la ligne où tu es (c'est tout)<br/>
+(au niveau du code, même pas besoin de faire de projectile, juste des FX sur le canon quand il tire et sur l'ennemi touché le cas échéant)<br/>
+***
+Nom : Crow<br/>
+Indicateur de dmg: 50<br/>
+Description : Lance un corbeau à tête chercheuse. Il se déplace case par case vers l'avant. A chaque fois qu'il va vers l'avant, il peux aussi choisir d'aller a droite ou a gauche en fonction des ennemis qu'il y a.<br/>
+***
+Nom : Shock<br/>
+Indicateur de dmg: 20<br/>
+Description : Comme le canon, moins de dégats, mais stun l'ennemi pendant X secondes (moins de 5 ça c'est sur, mais idk cb)<br/>
+***
+Nom : Spear of Justice<br/>
+Indicateur de dmg: 30<br/>
+Description : Envoie une lance qui transperce les ennemis. A chaque ennemi touché, double les dégâts au prochain ennemi.<br/>
+Schéma:<br/>
+![](https://cdn.discordapp.com/attachments/927847696969130004/928931749445120020/unknown.png)
+***
+Nom : Shockgun<br/>
+Indicateur de dmg: 60<br/>
+Description : Envoie un petit éclair d'électricité tout droit. Quand il touche un ennemi, repars en direction de l'ennemi le plus proche (derrière cet ennemi touché. L'éclair ne peux pas revenir vers nous genre. clair? ). Les dégats se divisent par 2 à chaque ennemi touché.<br/>
+Schéma :<br/>
+![](https://cdn.discordapp.com/attachments/927847696969130004/928931749445120020/unknown.png)
+***
+Nom : Kunaïs<br/>
+Indicateur de dmg: 10<br/>
+Description : lance deux cônes de kunais.<br/>
+Schéma :<br/>
+![](https://cdn.discordapp.com/attachments/927847696969130004/928932270222479370/unknown.png)<br/>
+***
+Nom : Tsunami<br/>
+Indicateur de dmg: 30<br/>
+Description : plante tes mains dans le sol, et déclenche un tsunami avec le terrain (pas d'eau, mais avec du BETON genre, parce que tu peux rendre le béton liquide, réarrangement moléculaire)<br/>
+Schéma :<br/>
+![](https://cdn.discordapp.com/attachments/927847696969130004/928932392209645578/unknown.png)
