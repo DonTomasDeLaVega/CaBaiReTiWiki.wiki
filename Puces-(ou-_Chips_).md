@@ -13,3 +13,5 @@ Mais avant, une session de Q&A (c'est plus une légende des schémas, du coup.):
 * Cases bleus: cases free, cases rouges: cases touchées par l'attaque.
 * Des fois, un schéma va que nous embrouiller, une bonne descriptions vaut mieux qu'un schéma parfois. Par conséquent, parfois il n'y a pas de schémas.
 * Si jamais y'a une attaque qui se fait en plusieurs temps et pas instantanément (voir la prochaine que je vais mettre, j'ai eu une idée), on peux mettre des cases bleues mais avec des chiffres.
+# Chips: Corps à Corps (ou CaC)
+![](https://cdn.discordapp.com/attachments/927847696969130004/928929770769633290/unknown.png)
