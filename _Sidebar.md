@@ -14,3 +14,5 @@
 [**3C**](https://github.com/DonTomasDeLaVega/CaBaiReTiWiki/wiki/3C)
 * [Partie PC](https://github.com/DonTomasDeLaVega/CaBaiReTiWiki/wiki/3C#pc)
 * [Partie Mobile](https://github.com/DonTomasDeLaVega/CaBaiReTiWiki/wiki/3C#mobile-)
+
+[**Puces (aka _Chips_)**](https://github.com/DonTomasDeLaVega/CaBaiReTiWiki/wiki/Puces-(ou-_Chips_))
