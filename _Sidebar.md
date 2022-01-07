@@ -16,3 +16,6 @@
 * [Partie Mobile](https://github.com/DonTomasDeLaVega/CaBaiReTiWiki/wiki/3C#mobile-)
 
 [**Puces (aka _Chips_)**](https://github.com/DonTomasDeLaVega/CaBaiReTiWiki/wiki/Puces-(ou-_Chips_))
+* [Corps à corps](https://github.com/DonTomasDeLaVega/CaBaiReTiWiki/wiki/Puces-(ou-_Chips_)#chips-corps-%C3%A0-corps-ou-cac)
+* [Distance](https://github.com/DonTomasDeLaVega/CaBaiReTiWiki/wiki/Puces-(ou-_Chips_)#chips-distance)
+* [Spécial](https://github.com/DonTomasDeLaVega/CaBaiReTiWiki/wiki/Puces-(ou-_Chips_)#chips-sp%C3%A9cial)
