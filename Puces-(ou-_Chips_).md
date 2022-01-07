@@ -3,3 +3,13 @@ Ces chips peuvent avoir plusieurs attributs:<br/>
 * Leurs DI, ou Damage Indicator. Un nombre avec un ordre de grandeur entre 10¹ et 10² (ou 0 pour certaines cartes.), qui indique le nombre de dégâts que fera la puce à chaque fois qu'elle doit en faire.<br/>
 Par exemple, si une puce à 30 en DI, et correspond a un boomerang qui traverse les ennemis avant de revenir vers nous; le boomerang fera 30 à l'aller **et** 30 au retour.
 > Attention: dans certaines cartes, les dégâts entre les ennemis peuvent changer sous certaines conditions, et elles seront précisées.
+* Leurs type: Corps à corps, distance ou spécial. Assez explicite, à part pour spécial: c'est simplement les puces qui ne font pas de dégâts, déjà, ou bien les puces dont les dégâts ne rentre dans aucune des deux autre catégories.
+
+Sinon, évidemment, chaque puce à un nom et une description, et dans ce document, il y a également un schéma pour chaque puce.
+D'ailleurs, voici toutes les puces du jeu!
+Mais avant, une session de Q&A (c'est plus une légende des schémas, du coup.):
+* Le rond vert c'est le joueur
+* Les ennemis c'est les démons emojis là
+* Cases bleus: cases free, cases rouges: cases touchées par l'attaque.
+* Des fois, un schéma va que nous embrouiller, une bonne descriptions vaut mieux qu'un schéma parfois. Par conséquent, parfois il n'y a pas de schémas.
+* Si jamais y'a une attaque qui se fait en plusieurs temps et pas instantanément (voir la prochaine que je vais mettre, j'ai eu une idée), on peux mettre des cases bleues mais avec des chiffres.
