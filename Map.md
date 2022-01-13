@@ -1,4 +1,3 @@
-Vous trouverez ici tout les monstres du jeu.<br/>
 Plus Suizen avance sur la carte, plus les ennemis sont des robots en bon état, et il y a pour l'instant 3 paliers de prévus.
 # Palier 1 : La décharge
 ## Ambiance
