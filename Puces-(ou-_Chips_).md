@@ -110,6 +110,23 @@ Indicateur de dmg: 30<br/>
 Description : plante tes mains dans le sol, et déclenche un tsunami avec le terrain (pas d'eau, mais avec du BETON genre, parce que tu peux rendre le béton liquide, réarrangement moléculaire)<br/>
 Schéma :<br/>
 ![](https://cdn.discordapp.com/attachments/927847696969130004/928932392209645578/unknown.png)
+***
+Nom : Bluetooth Wave<br/>
+Indicateur de dmg: 80<br/>
+Description : Envoie une onde modérément lente, qui, quand elle touche un ennemi, lui fait des dégâts. Si l'ennemi touché est en plusieurs exemplaires sur le terrain, réplique les dégâts sur les autres exemplaires.<br/>
+Schéma :<br/>
+![](https://cdn.discordapp.com/attachments/927847696969130004/928931749445120020/unknown.png)
+***
+Nom : Open Fire!<br/>
+Indicateur de dmg: 40<br/>
+Description : transforme ton bras en canon et tire un projectile de lumière qui fait des dégats au premier ennemi touché sur la ligne où tu es (comme le Blaster). Si ça touche, mitraille l'ennemi de pleins de coups. (invincible au CaC pendant ce temps là)<br/>
+
+
+***
+
+
+
+
 # Chips: Spécial
 Nom : Shock Fiber
 Indicateur de dmg: 0/aucun<br/>
@@ -126,4 +143,8 @@ Type : spécial<br/>
 ***
 Nom : Attack++<br/>
 Indicateur de dmg: 20<br/>
-Description : augmente l'indicateur de dégats de la puce précédente choisie de 20<br/>
+Description : augmente l'indicateur de dégâts de la puce précédente choisie de 20<br/>
+***
+Nom : Voodoo strike<br/>
+Indicateur de dmg: 40<br/>
+Description : Fais 30 de dégâts sur le dernier ennemi touché. Si il y en avait plusieurs, alors les touche tous.<br/>
