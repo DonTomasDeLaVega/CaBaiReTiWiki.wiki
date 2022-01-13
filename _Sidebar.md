@@ -31,4 +31,4 @@
   * [Ambiance](https://github.com/DonTomasDeLaVega/CaBaiReTiWiki/wiki/Bestiaire#ambiance-2)
   * [Ennemis](https://github.com/DonTomasDeLaVega/CaBaiReTiWiki/wiki/Bestiaire#ennemis-2)
 
-[**Mini-jeux**](https://github.com/DonTomasDeLaVega/CaBaiReTiWiki/wiki/Mini jeux)
+[**Mini-jeux**](https://github.com/DonTomasDeLaVega/CaBaiReTiWiki/wiki/Mini-jeux)
