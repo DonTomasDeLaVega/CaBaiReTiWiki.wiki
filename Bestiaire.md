@@ -1,2 +1,29 @@
 Vous trouverez ici tout les monstres du jeu.<br/>
-Plus Suizen avance sur la carte, plus les ennemis sont des robots en bon état.
+Plus Suizen avance sur la carte, plus les ennemis sont des robots en bon état, et il y a pour l'instant 3 paliers de prévus.
+# Palier 1 : La décharge
+## Ambiance
+La décharge a son ambiance. Oscar, do the thing :)
+## Ennemis
+### Toaster
+Description: Ni plus ni moins qu'un vieux grille pain tout pété avec des câbles qui sortent de partout.<br/>
+Comportement IA: Se déplace de manière random. Il se tp de cases en cases sur toute la grille, 4 à 6 fois d'affilées. Quand il a finit de se déplacer, se tp une dernière fois devant le joueur et tente de l'électrocuter avec ses câbles.<br/>
+Attaque: Electric Touch (sans le stun d'après coup)
+### Radiohead
+Description: Une vieille radio sur pied. terrifiant.<br/>
+Comportement IA: Se déplace bêtement pour s'aligner sur la même colonne que le joueur. Quand il reste aligné plus de 0.5 seconde, lance son attaque a distance.<br/>
+Attaque: Bluetooth Wave (sans la partie de réplication des dégâts sur les mêmes ennemis)<br/>
+
+
+
+# Palier 2 : Suburbia
+## Ambiance
+Suburbia a son ambiance. Oscar, do the thing :)
+## Ennemis
+### Toaster
+Description: Ni plus ni moins qu'un vieux grille pain tout pété avec des câbles qui sortent de partout.<br/>
+Comportement IA: Se déplace de manière random. Il se tp de cases en cases sur toute la grille, 4 à 6 fois d'affilées. Quand il a finit de se déplacer, se tp une dernière fois devant le joueur et tente de l'électrocuter avec ses câbles.<br/>
+Attaque: Electric Touch (sans le stun d'après coup)
+### Radiohead
+Description: Une vieille radio sur pied. terrifiant.<br/>
+Comportement IA: Se déplace bêtement pour s'aligner sur la même colonne que le joueur. Quand il reste aligné plus de 0.5 seconde, lance son attaque a distance.<br/>
+Attaque: Bluetooth Wave (sans la partie de réplication des dégâts sur les mêmes ennemis)<br/>
