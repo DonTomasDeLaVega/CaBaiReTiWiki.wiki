@@ -20,7 +20,7 @@
 * [Distance](https://github.com/DonTomasDeLaVega/CaBaiReTiWiki/wiki/Puces-(ou-_Chips_)#chips-distance)
 * [Spécial](https://github.com/DonTomasDeLaVega/CaBaiReTiWiki/wiki/Puces-(ou-_Chips_)#chips-sp%C3%A9cial)
 
-[**Map**](https://github.com/DonTomasDeLaVega/CaBaiReTiWiki/wiki/Bestiaire)
+[**Map**](https://github.com/DonTomasDeLaVega/CaBaiReTiWiki/wiki/Map)
 * [La Décharge](https://github.com/DonTomasDeLaVega/CaBaiReTiWiki/wiki/Bestiaire#palier-1--la-d%C3%A9charge)
   * [Ambiance](https://github.com/DonTomasDeLaVega/CaBaiReTiWiki/wiki/Bestiaire#ambiance)
   * [Ennemis](https://github.com/DonTomasDeLaVega/CaBaiReTiWiki/wiki/Bestiaire#ennemis)
