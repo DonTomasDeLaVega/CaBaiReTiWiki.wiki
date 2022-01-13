@@ -30,9 +30,29 @@ Schéma :<br/>
 Nom : Mutation : Rapier<br/>
 Indicateur de dmg: 110<br/>
 Description : transforme ton bras en rapière, une longue épée, et tape les deux blocs devant toi en longueur.<br/>
-Type : corps à corps<br/>
 Schéma :<br/>
 ![](https://cdn.discordapp.com/attachments/927847696969130004/928932196885090324/unknown.png)<br/>
+***
+Nom : Electric Touch<br/>
+Indicateur de dmg: 10
+Description : Touche l'ennemi devant toi et électrocute le 3 fois d'affilée, puis le stun 2s<br/>
+Schéma :<br/>
+![](https://cdn.discordapp.com/attachments/927847696969130004/928932050428387369/unknown.png)<br/>
+***
+Nom : Wifi punch<br/>
+Indicateur de dmg: 100<br/>
+Description : donne un coup de paume rapide devant toi. Si l'ennemi touché est en plusieurs exemplaires sur le terrain, réplique les dégâts sur les autres exemplaires.<br/>
+![](https://cdn.discordapp.com/attachments/927847696969130004/928932050428387369/unknown.png)<br/>
+***
+Nom : Sword Rush<br/>
+Indicateur de dmg: 40<br/>
+Description : transforme ton bras en rapière, une longue épée, et tape les deux blocs devant toi en longueur. Si ça touche, assaille l'ennemi de pleins de coups. Certains coups font aussi des dégâts sur les cases adjacentes. invincible aux attaques distances pdt ce temps là<br/>
+Schéma : (le premier coup)<br/>
+![](https://cdn.discordapp.com/attachments/927847696969130004/928932196885090324/unknown.png)<br/>
+
+***
+
+
 # Chips: Distance
 Nom : Ondulation<br/>
 Indicateur de dmg: 30<br/>
