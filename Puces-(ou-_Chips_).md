@@ -15,36 +15,36 @@ Mais avant, une session de Q&A (c'est plus une légende des schémas, du coup.):
 * Si jamais y'a une attaque qui se fait en plusieurs temps et pas instantanément (voir la prochaine que je vais mettre, j'ai eu une idée), on peux mettre des cases bleues mais avec des chiffres.
 * Si vous voyez deux schémas, c'est que l'attaque est légèrement différente en fonction de la position du joueur.
 # Chips: Corps à Corps (ou CaC)
-Nom : Mutation : Sword<br/>
+### Nom : Mutation : Sword<br/>
 Indicateur de dmg: 90<br/>
 Description : transforme ton bras en épée, et tape le bloc devant toi.<br/>
 Schéma :<br/>
 ![](https://cdn.discordapp.com/attachments/927847696969130004/928932050428387369/unknown.png)<br/>
 ***
-Nom : Mutation : Cleaver<br/>
+### Nom : Mutation : Cleaver<br/>
 Indicateur de dmg: 90<br/>
 Description : transforme ton bras en large épée, et tape les trois blocs devant toi.<br/>
 Schéma :<br/>
 ![](https://cdn.discordapp.com/attachments/927847696969130004/928932136126390300/unknown.png)<br/>
 ***
-Nom : Mutation : Rapier<br/>
+### Nom : Mutation : Rapier<br/>
 Indicateur de dmg: 110<br/>
 Description : transforme ton bras en rapière, une longue épée, et tape les deux blocs devant toi en longueur.<br/>
 Schéma :<br/>
 ![](https://cdn.discordapp.com/attachments/927847696969130004/928932196885090324/unknown.png)<br/>
 ***
-Nom : Electric Touch<br/>
+### Nom : Electric Touch<br/>
 Indicateur de dmg: 10
 Description : Touche l'ennemi devant toi et électrocute le 3 fois d'affilée, puis le stun 2s<br/>
 Schéma :<br/>
 ![](https://cdn.discordapp.com/attachments/927847696969130004/928932050428387369/unknown.png)<br/>
 ***
-Nom : Wifi punch<br/>
+### Nom : Wifi punch<br/>
 Indicateur de dmg: 100<br/>
 Description : donne un coup de paume rapide devant toi. Si l'ennemi touché est en plusieurs exemplaires sur le terrain, réplique les dégâts sur les autres exemplaires.<br/>
 ![](https://cdn.discordapp.com/attachments/927847696969130004/928932050428387369/unknown.png)<br/>
 ***
-Nom : Sword Rush<br/>
+### Nom : Sword Rush<br/>
 Indicateur de dmg: 40<br/>
 Description : transforme ton bras en rapière, une longue épée, et tape les deux blocs devant toi en longueur. Si ça touche, assaille l'ennemi de pleins de coups. Certains coups font aussi des dégâts sur les cases adjacentes. invincible aux attaques distances pdt ce temps là<br/>
 Schéma : (le premier coup)<br/>
