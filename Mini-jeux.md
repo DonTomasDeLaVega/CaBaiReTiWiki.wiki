@@ -1,1 +1,1 @@
-Il y a différents mini jeux, nécessaire au joueur mobile, afin qu'il remplisse une jauge permettant de renvoyer des chips au joueur PC une fois de plus. (WIP)
+Il y a différents mini jeux, nécessaire au joueur mobile, afin qu'il remplisse une jauge permettant de renvoyer des chips au joueur PC une fois de plus. En voici une liste non exhaustive, ils sont tous réalisables avec l'utilisation seule du doigt du joueur.
